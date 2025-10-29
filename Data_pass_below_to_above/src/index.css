@@ -1,0 +1,10 @@
+.c{
+  background-color: red;
+  color: #fff;
+  width: 100px;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 5px 10px;
+  font-weight: 1000;
+
+}
